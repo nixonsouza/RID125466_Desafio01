@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Dev News - Blog de Desenvolvimento</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>The Dev News</h1>
+        </div>
+    </header>
+
+    <main>
+        <div class="main-content">
+            <!-- Featured Post -->
+            <article class="featured-post">
+                <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=800&h=600&fit=crop" alt="Cityscape">
+                <div class="featured-content">
+                    <span class="featured-category">opinião</span>
+                    <h2>Como é ser um desenvolvedor</h2>
+                    <p class="featured-author">By <strong>Fabio Tetsuo</strong></p>
+                </div>
+            </article>
+
+            <!-- Recent Posts -->
+            <div class="section-header">
+                <h3>Posts mais recentes</h3>
+                <a href="#ver-todos">Ver todos</a>
+            </div>
+
+            <div class="posts-grid">
+                <article class="post-card">
+                    <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=400&fit=crop" class="post-image" alt="Desenvolvimento mobile">
+                    <div class="post-content">
+                        <span class="post-category">desenvolvimento</span>
+                        <h3 class="post-title">Desenvolvimento mobile</h3>
+                        <p class="post-author">By Fabio Tetsuo</p>
+                        <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. In dapibus interdum semper mauris convallis fusce sem odio. Vitae montes ridiculus duis...</p>
+                        <p class="post-date">22 Agosto 2022</p>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <img src="https://images.unsplash.com/photo-1551434678-e076c223a692?w=600&h=400&fit=crop" class="post-image" alt="Vida profissional">
+                    <div class="post-content">
+                        <span class="post-category">saúde</span>
+                        <h3 class="post-title">Balancear vida profissional e pessoal</h3>
+                        <p class="post-author">By Reche Sattrowan</p>
+                        <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. Et consectetur et consectetur et metus. In tempor...</p>
+                        <p class="post-date">22 Agosto 2022</p>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=600&h=400&fit=crop" class="post-image" alt="VSCode">
+                    <div class="post-content">
+                        <span class="post-category">desenvolvimento</span>
+                        <h3 class="post-title">Configurando VSCode</h3>
+                        <p class="post-author">By Fabio Tetsuo</p>
+                        <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. Erat integer nulla vitae elit dignissim massa aliquam vel tellus. Ipsum massa...</p>
+                        <p class="post-date">22 Agosto 2022</p>
+                    </div>
+                </article>
+
+                <article class="post-card">
+                    <img src="https://images.unsplash.com/photo-1547082299-de196ea013d6?w=600&h=400&fit=crop" class="post-image" alt="Monitores">
+                    <div class="post-content">
+                        <span class="post-category">produtividade</span>
+                        <h3 class="post-title">2 monitores ou 1 ultrawide?</h3>
+                        <p class="post-author">By Fulano da Silva</p>
+                        <p class="post-excerpt">Lorem ipsum dolor sit amet consectetur. Accu molestie posuere enim pretium venenatis nunc ligula donec a. Velit senectus amet nulla...</p>
+                        <p class="post-date">22 Agosto 2022</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+
+        <!-- Sidebar -->
+        <aside>
+            <!-- Popular Posts -->
+            <section class="sidebar-section">
+                <div class="sidebar-header">Posts populares</div>
+                <div class="popular-post">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=200&h=200&fit=crop" alt="Desenvolvimento">
+                    <div class="popular-post-info">
+                        <h4>Desenvolvimento atual</h4>
+                        <p>22 Agosto 2022</p>
+                    </div>
+                </div>
+                <div class="popular-post">
+                    <img src="https://images.unsplash.com/photo-1618401471353-b98afee0b2eb?w=200&h=200&fit=crop" alt="GitLab vs GitHub">
+                    <div class="popular-post-info">
+                        <h4>GitLab vs GitHub</h4>
+                        <p>22 Agosto 2022</p>
+                    </div>
+                </div>
+                <div class="popular-post">
+                    <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=200&h=200&fit=crop" alt="Café">
+                    <div class="popular-post-info">
+                        <h4>Café atrapalha?</h4>
+                        <p>22 Agosto 2022</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Categories -->
+            <section class="sidebar-section">
+                <div class="sidebar-header">Categorias</div>
+                <ul class="category-list">
+                    <li>
+                        <span>saúde</span>
+                        <span class="category-count">(1)</span>
+                    </li>
+                    <li>
+                        <span>desenvolvimento</span>
+                        <span class="category-count">(2)</span>
+                    </li>
+                    <li>
+                        <span>produtividade</span>
+                        <span class="category-count">(2)</span>
+                    </li>
+                    <li>
+                        <span>opinião</span>
+                        <span class="category-count">(1)</span>
+                    </li>
+                </ul>
+            </section>
+        </aside>
+    </main>
+
+    <footer>
+        <p>Copyright©The Dev News</p>
+    </footer>
+</body>
+</html>
